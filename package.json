@@ -1,0 +1,35 @@
+{
+  "name": "sina-programming-language",
+  "displayName": "Sina Programming Language",
+  "description": "VS Code support for the Sina programming language",
+  "version": "0.0.1",
+  "publisher": "OmarElnagar",
+  "icon": "images/sina-logo.jpg",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IamaProgrammer9/sina-extension"
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "sina",
+        "aliases": ["Sina", "sina"],
+        "extensions": [".sina"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "sina",
+        "scopeName": "source.sina",
+        "path": "./syntaxes/sina.tmLanguage.json"
+      }
+    ]
+  }
+}

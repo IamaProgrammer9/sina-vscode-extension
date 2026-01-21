@@ -1,0 +1,78 @@
+{
+  "scopeName": "source.sina",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#keywords" },
+    { "include": "#types" },
+    { "include": "#strings" },
+    { "include": "#numbers" },
+    { "include": "#functions" },
+    { "include": "#variables" }
+  ],
+  "repository": {
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.declaration.sina",
+          "match": "\\b(let|const)\\b"
+        },
+        {
+          "name": "keyword.control.conditional.sina",
+          "match": "\\b(if|else)\\b"
+        },
+        {
+          "name": "keyword.control.exit.sina",
+          "match": "\\b(exit)\\b"
+        }
+      ]
+    },
+    "variables": {
+      "patterns": [
+        {
+          "name": "variable.other.sina",
+          "match": "(?<=\\b(let|const)\\s)\\w+"
+        }
+      ]
+    },
+    "types": {
+      "patterns": [
+        {
+          "name": "storage.type.sina",
+          "match": "\\b(int|str)\\b"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.single.sina",
+          "match": "'([^'\\\\]|\\\\.)*'"
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.sina",
+          "match": "\\b\\d+\\b"
+        }
+      ]
+    },
+    "functions": {
+      "patterns": [
+        {
+          "name": "entity.name.function.sina",
+          "match": "\\b(println|int_input|input)\\b(?=\\s*\\()"
+        }
+      ]
+    },
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.number-sign.sina",
+          "match": "#.*$"
+        }
+      ]
+    }
+  }
+}
